@@ -14,7 +14,7 @@ import com.telecom.api.payload.User;
 
 import io.restassured.response.Response;
 
-/**
+ * End-to-End Test Suite executing the complete 10-step contact lifecycle flow:
  * End-to-End Test Suite executing the complete 10-step testing flow defined in the Capstone specification:
  * Add User -> Get user profile -> Update user -> Login user -> Add Contact -> Get contact list -> Get contact -> Update full contact -> Update partial contact -> Logout User
  */
